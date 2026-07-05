@@ -1,0 +1,32 @@
+modules = ["nodejs-24"]
+
+[deployment]
+router = "application"
+deploymentTarget = "autoscale"
+
+[deployment.postBuild]
+args = ["pnpm", "store", "prune"]
+env = { "CI" = "true" }
+
+[workflows]
+runButton = "Project"
+
+[agent]
+stack = "PNPM_WORKSPACE"
+expertMode = true
+
+[postMerge]
+path = "scripts/post-merge.sh"
+timeoutMs = 20000
+
+[userenv]
+
+[userenv.shared]
+AI_API_KEY = "sk-dzcxkIXBJ_yNBqxHowdZVWbXjhX4AzkFR1tao9Hm-Wbdh69e"
+AI_BASE_URL = "https://chat-gateway-v-2--ngaylge.replit.app/v1"
+AI_MODEL = "kimi-k2"
+NODE_TLS_REJECT_UNAUTHORIZED = "0"
+TELEGRAM_BOT_TOKEN = "8719347705:AAFavmecisv8gKa1qecs4aOheNTLQPGcsmY"
+TELEGRAM_CHAT_ID = "7390867903"
+BOUNTY_WALLET = "TPxz1M3uoL7QKMdJbmjdd9wyvVzMWwhNky"
+BOUNTY_NETWORK = "TRON/TRC20"

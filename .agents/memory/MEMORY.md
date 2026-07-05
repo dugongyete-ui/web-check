@@ -1,0 +1,1 @@
+- [AI Gateway Config](ai-gateway.md) — kimi-k2 model di chat-gateway-v-2--ngaylge.replit.app; AI_MODEL env var harus tepat atau gateway error
